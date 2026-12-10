@@ -1,0 +1,11 @@
+# Pinned to the versions that TRAINED the model (found inside the joblib:
+# _sklearn_version = 1.6.1, numpy 2.x). Streamlit Cloud was installing the
+# latest scikit-learn, which cannot unpickle a 1.6.1 model -> TypeError.
+# Also add runtime.txt (python-3.12) so Cloud uses the same Python as Colab.
+streamlit==1.49.1
+scikit-learn==1.6.1
+numpy==2.2.6
+scipy==1.16.2
+pandas==2.3.3
+joblib==1.5.2
+matplotlib==3.10.7
